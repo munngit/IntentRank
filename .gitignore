@@ -179,3 +179,16 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+# ---- IntentRank (Colab) ----
+# Data & models (keep these in Google Drive)
+data/
+models/
+*.csv
+*.parquet
+*.pkl
+*.pt
+*.zip
+
+# Colab default folder
+sample_data/
